@@ -1,0 +1,16 @@
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\bin\Debug\net10.0-windows\etudiant.exe
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\bin\Debug\net10.0-windows\etudiant.deps.json
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\bin\Debug\net10.0-windows\etudiant.runtimeconfig.json
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\bin\Debug\net10.0-windows\etudiant.dll
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\bin\Debug\net10.0-windows\etudiant.pdb
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\etudiant.Form1.resources
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\etudiant.vbproj.GenerateResource.cache
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\etudiant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\etudiant.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\etudiant.AssemblyInfo.vb
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\etudiant.vbproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\etudiant.dll
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\refint\etudiant.dll
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\etudiant.pdb
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\etudiant.genruntimeconfig.cache
+C:\Users\HP\Desktop\Study\vbnetprject\etudiant\etudiant\obj\Debug\net10.0-windows\ref\etudiant.dll
